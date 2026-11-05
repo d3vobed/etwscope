@@ -1,0 +1,2 @@
+timestamp,provider,total_events,normal,suspicious,critical,unique_pids,event_types,trs,visibility_pct,telemetry_ignorance_pct
+2026-06-26 17:59:12,Microsoft-Windows-Kernel-Process,0,0,0,0,0,0,1.0000,100.0,0.0

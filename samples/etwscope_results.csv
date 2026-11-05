@@ -1,0 +1,7 @@
+Timestamp,Baseline_File,Mutated_File,Provider,F_baseline,H_baseline,CV_t_baseline,F_mutated,H_mutated,CV_t_mutated,TRS,Visibility_Pct,Missing_Event_Types,Direct_Syscall_Evasion,Kernel_HWBP_Evasion,General_Loss,Lambda,Epsilon
+2026-06-26T19:21:13.126425,etwscope_live_1782496315.json,etwscope_live_1782496823.json,Microsoft-Windows-Kernel-Process,5655,1.548206,4.099547,10926,1.385479,5.163995,0.763213,76.32,0,0,0,0,,
+2026-06-26T19:21:14.344317,etwscope_live_1782496315.json,etwscope_live_1782497450.json,Microsoft-Windows-Kernel-Process,5655,1.548206,4.099547,4160,1.465492,3.87223,0.662335,66.23,0,0,0,0,,
+2026-06-26T19:21:26.075402,etwscope_live_1782496315.json,etwscope_live_1782496823.json,Microsoft-Windows-Kernel-Process,5655,1.548206,4.099547,10926,1.385479,5.163995,0.763213,76.32,0,0,0,0,,
+2026-06-26T19:21:27.006481,etwscope_live_1782496315.json,etwscope_live_1782497450.json,Microsoft-Windows-Kernel-Process,5655,1.548206,4.099547,4160,1.465492,3.87223,0.662335,66.23,0,0,0,0,,
+2026-06-26T19:21:51.558140,etwscope_live_1782496315.json,etwscope_live_1782496823.json,Microsoft-Windows-Kernel-Process,5655,1.548206,4.099547,10926,1.385479,5.163995,0.763213,76.32,0,0,0,0,,
+2026-06-26T19:21:52.629064,etwscope_live_1782496315.json,etwscope_live_1782497450.json,Microsoft-Windows-Kernel-Process,5655,1.548206,4.099547,4160,1.465492,3.87223,0.662335,66.23,0,0,0,0,,
